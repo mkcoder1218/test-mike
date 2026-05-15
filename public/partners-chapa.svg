@@ -1,0 +1,6 @@
+<svg width="160" height="72" viewBox="0 0 160 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="72" rx="16" fill="white"/>
+  <path d="M72 18C65.373 18 60 23.373 60 30V32H68V30C68 27.791 69.791 26 72 26H77V18H72Z" fill="#56C271"/>
+  <path d="M83 18H91V26H83C78.582 26 75 29.582 75 34V34H67C67 25.163 74.163 18 83 18Z" fill="#56C271"/>
+  <text x="54" y="54" fill="#56C271" font-family="Arial, sans-serif" font-size="22" font-weight="800">Chapa</text>
+</svg>

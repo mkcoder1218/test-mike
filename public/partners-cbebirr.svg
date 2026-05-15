@@ -1,0 +1,7 @@
+<svg width="160" height="72" viewBox="0 0 160 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="72" rx="16" fill="white"/>
+  <text x="48" y="28" fill="#8E2C8C" font-family="Arial, sans-serif" font-size="12" font-weight="700">CBE</text>
+  <text x="44" y="50" fill="#8E2C8C" font-family="Arial, sans-serif" font-size="28" font-weight="800">Birr</text>
+  <path d="M97 26L108 21L114 27L102 33L97 26Z" fill="#D8A547"/>
+  <text x="65" y="59" fill="#D8A547" font-family="Arial, sans-serif" font-size="8" font-weight="700">ETHIOPIA</text>
+</svg>

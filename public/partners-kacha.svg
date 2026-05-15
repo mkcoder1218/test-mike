@@ -1,0 +1,6 @@
+<svg width="160" height="72" viewBox="0 0 160 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="72" rx="16" fill="white"/>
+  <path d="M70 16C70 24 76 28 81 32L69 44C66 47 67 52 72 52H77L88 40C92 36 92 30 88 26L80 18C77 15 73 14 70 16Z" fill="#F59E0B"/>
+  <path d="M90 18L82 26C78 30 78 36 82 40L93 52H98C103 52 104 47 101 44L89 32C94 28 100 24 100 16C97 14 93 15 90 18Z" fill="#FACC15"/>
+  <text x="65" y="62" fill="black" font-family="Arial, sans-serif" font-size="14" font-weight="700">Kacha</text>
+</svg>

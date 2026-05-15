@@ -1,0 +1,8 @@
+<svg width="160" height="72" viewBox="0 0 160 72" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="160" height="72" rx="16" fill="white"/>
+  <circle cx="80" cy="36" r="20" fill="#12A53A"/>
+  <text x="64" y="40" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="800">M</text>
+  <rect x="72" y="28" width="16" height="16" rx="2" fill="#D71920"/>
+  <text x="74.5" y="40" fill="white" font-family="Arial, sans-serif" font-size="10" font-weight="800">P</text>
+  <text x="90" y="40" fill="white" font-family="Arial, sans-serif" font-size="12" font-weight="800">ESA</text>
+</svg>
